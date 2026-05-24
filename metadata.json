@@ -1,0 +1,6 @@
+{
+  "name": "Keyz Sound Studios",
+  "description": "Professional digital recording, mixing, and mastering studio based in Mogoditshane, Botswana under chief engineer Bakang Creflo Ribase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
